@@ -70,6 +70,9 @@ mod config;
 )]
 mod keys;
 
+#[cfg(test)]
+mod prototype;
+
 /// Module `generated` contains the generated Protobuf messages and the
 /// `RouteLookupService` client stub for the `grpc.lookup.v1` package. They are
 /// an implementation detail consumed only within grpc-rls. The blanket `allow`

@@ -32,6 +32,7 @@ serde_json = { workspace = true, default-features = true }
 
 [dev-dependencies]
 grpc = { workspace = true, features = ["__internal-test-utils"] }
+tokio = { workspace = true, features = ["macros", "rt", "test-util", "time"] }
 
 [build-dependencies]
 grpc-protobuf-build = { workspace = true, default-features = true }
